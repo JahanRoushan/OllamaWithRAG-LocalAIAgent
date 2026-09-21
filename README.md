@@ -1,10 +1,8 @@
-# Local AI Agent with RAG - Simple Amazon Review CSV
-
-This version uses a **small, simple CSV file included directly in the project**. There is no dataset download step.
+# Local AI Agent with RAG 
 
 ## Dataset
 
-The project includes `amazon_reviews.csv` with 100 Amazon-style product reviews. It is intentionally small so you can run the project locally without spending a long time downloading and embedding a large dataset.
+amazon_reviews.csv
 
 Columns:
 
@@ -48,12 +46,4 @@ On the first run, the CSV reviews are embedded and stored in `chroma_amazon_revi
 - What problems are mentioned repeatedly?
 - Summarize the positive and negative feedback.
 
-## Using your own CSV
 
-You can replace `amazon_reviews.csv` with another CSV as long as it has these five columns:
-
-```text
-Product,Review,Rating,Date,VerifiedPurchase
-```
-
-After replacing the CSV, delete `chroma_amazon_reviews_db/` so the new reviews are embedded.
